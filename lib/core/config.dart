@@ -6,11 +6,12 @@
 class AppConfig {
   static const supabaseUrl = String.fromEnvironment(
     'SUPABASE_URL',
-    defaultValue: 'https://YOUR-PROJECT.supabase.co',
+    defaultValue: '***REMOVED***',
   );
   static const supabaseAnonKey = String.fromEnvironment(
     'SUPABASE_ANON_KEY',
-    defaultValue: 'YOUR-ANON-KEY',
+    defaultValue:
+        '***REMOVED***',
   );
 
   static bool get isConfigured =>
