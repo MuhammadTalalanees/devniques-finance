@@ -70020,7 +70020,7 @@ c6=A.be(J.h(c4,"entry_at"))
 c7=A.be(J.h(c4,"exit_at"))
 if(c5==null||c6==null)continue
 g0=A.iV(c6)
-if(c7==null){if(A.ae(g0)===A.ae(b2)&&A.ah(g0)===A.ah(b2)&&A.bg(g0)===A.bg(b2))f8=b2
+if(c7==null){if(A.ae(g0)===A.ae(b2)&&A.ah(g0)===A.ah(b2)&&A.bg(g0)===A.bg(b2))f8=new A.ay(Date.now(),0,!1)
 else f8=g0
 if(f8.ni(g0))f8=g0}else{f8=A.iV(c7)
 c8=B.l.aU(f8.b-g0.b+1000*(f8.a-g0.a),6e7)
