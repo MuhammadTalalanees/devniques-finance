@@ -70012,19 +70012,35 @@ J.aS(c2,b5,g3)}if(g3.h(0,b9)==null)g3.l(0,b9,A.b([],f8))
 g3=J.h(c2,b5).h(0,b9)
 g3.toString
 J.pR(g3,A.b([b8,c0],f8))}c3=A.w(f9,t.S)
+c9=A.w(f9,g2)
 for(b3=J.ar(e);b3.p();){c4=b3.gH(b3)
 if(!J.e(J.h(c4,"source"),"wifi"))continue
 c5=A.be(J.h(c4,"user_id"))
 c6=A.be(J.h(c4,"entry_at"))
 c7=A.be(J.h(c4,"exit_at"))
-if(c5==null||c6==null||c7==null)continue
-f8=A.iV(c7)
+if(c5==null||c6==null)continue
 g0=A.iV(c6)
+if(c7==null){if(A.ae(g0)===A.ae(b2)&&A.ah(g0)===A.ah(b2)&&A.bg(g0)===A.bg(b2))f8=new A.ay(Date.now(),0,!1)
+else f8=g0
+if(f8.ni(g0))f8=g0}else{f8=A.iV(c7)
 c8=B.l.aU(f8.b-g0.b+1000*(f8.a-g0.a),6e7)
-if(c8<=0)continue
+if(c8<=0)continue}
+c6=c5+"|"+A.ae(g0)+"-"+B.o.bZ(B.l.j(A.ah(g0)),2,"0")+"-"+B.o.bZ(B.l.j(A.bg(g0)),2,"0")
+c4=J.h(c9,c6)
+if(c4==null)c7=0
+else{c8=J.KN(c4,new A.b1t())
+c7=J.KN(c4,new A.b1u())
+c7=B.l.aU(c7.b-c8.b+1000*(c7.a-c8.a),6e7)}
+if(c4==null){c4=A.b([],t.Ig)
+J.aS(c9,c6,c4)}
+J.pR(c4,A.b([g0,f8],t.Ig))
+c8=J.KN(c4,new A.b1t())
+c6=J.KN(c4,new A.b1u())
+c6=B.l.aU(c6.b-c8.b+1000*(c6.a-c8.a),6e7)-c7
+if(c6<=0)continue
 f8=J.h(c3,c5)
 if(f8==null)f8=0
-J.aS(c3,c5,f8+c8)}c9=new A.b1B()
+J.aS(c3,c5,f8+c6)}c9=new A.b1B()
 d0=A.w(f9,t.ng)
 for(b3=J.ar(a1);b3.p();){d1=b3.gH(b3)
 d2=A.Y(J.h(d1,"user_id"))
