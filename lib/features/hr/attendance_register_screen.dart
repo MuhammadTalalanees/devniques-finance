@@ -178,7 +178,7 @@ class _AttendanceRegisterScreenState
             DateTime.utc(nowWall.year, nowWall.month, nowWall.day)) {
           exit = nowWall; // still in today
         } else {
-          exit = day.add(const Duration(hours: 23, minutes: 59));
+          exit = entry; // no exit recorded — never invent 23:59
         }
         final days = byUser[uid] ??= {};
         (days[day] ??= []).addAll([entry, exit]);
