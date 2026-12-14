@@ -75685,7 +75685,7 @@ a6=l.c
 a6=$.cp().a5(a6)
 a7=A.l(k)
 a8=l.x
-if(!(function(){try{return (localStorage.getItem("_hlSeen")||"").split(",").indexOf(String(l.a))>=0}catch(e){return false}})())J.de(c0,(function(_n){_n.e=l.a;_n.f=a5;return _n})(new A.k8(B.n3,"Expense "+("Rs "+a6),a7+" \xb7 "+$.fI().a5(a8),B.Ni)))}j=J.dC(n,new A.bsp(c1)).cr(0,0,new A.bsq())
+if(l.c>=5000&&!(function(){try{return (localStorage.getItem("_hlSeen")||"").split(",").indexOf(String(l.a))>=0}catch(e){return false}})())J.de(c0,(function(_n){_n.e=l.a;_n.f=a5;return _n})(new A.k8(B.n3,"Expense "+("Rs "+a6),a7+" \xb7 "+$.fI().a5(a8),B.Ni)))}j=J.dC(n,new A.bsp(c1)).cr(0,0,new A.bsq())
 if(j>0)J.de(c0,new A.k8(B.acg,"Expenses today \u2014 "+("Rs "+$.cp().a5(j)),"Total debit today",B.Ni))
 p=2
 s=6
