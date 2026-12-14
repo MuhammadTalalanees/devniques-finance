@@ -75685,7 +75685,7 @@ a6=l.c
 a6=$.cp().a5(a6)
 a7=A.l(k)
 a8=l.x
-if(l.c>=5000&&!(function(){try{return (localStorage.getItem("_hlSeen")||"").split(",").indexOf(String(l.a))>=0}catch(e){return false}})())J.de(c0,(function(_n){_n.e=l.a;_n.f=a5;return _n})(new A.k8(B.n3,"Expense "+("Rs "+a6),a7+" \xb7 "+$.fI().a5(a8),B.Ni)))}j=J.dC(n,new A.bsp(c1)).cr(0,0,new A.bsq())
+if(l.c>=5000&&!(function(){try{return (localStorage.getItem("_hlSeen2")||"").split(",").indexOf(String(l.a))>=0}catch(e){return false}})())J.de(c0,(function(_n){_n.e=l.a;_n.f=a5;return _n})(new A.k8(B.n3,"Expense "+("Rs "+a6),a7+" \xb7 "+$.fI().a5(a8),B.Ni)))}j=J.dC(n,new A.bsp(c1)).cr(0,0,new A.bsq())
 if(j>0)J.de(c0,new A.k8(B.acg,"Expenses today \u2014 "+("Rs "+$.cp().a5(j)),"Total debit today",B.Ni))
 p=2
 s=6
@@ -75874,7 +75874,7 @@ o=o.length===0?s:A.D(o,s,s,s,s,s,s,s,s)
 return A.eV(!1,s,s,s,!0,s,s,s,!0,s,q,s,s,s,s,new A.bfD(this.b,r),!1,s,s,s,s,o,s,p,s,B.acI,s)},
 $S:147}
 A.bfD.prototype={
-$0(){A._hlId=this.b.e;A._hlQ=this.b.f;try{if(this.b.e!=null){var _s=(localStorage.getItem("_hlSeen")||"").split(",");if(_s.indexOf(String(this.b.e))<0)_s.push(String(this.b.e));localStorage.setItem("_hlSeen",_s.join(","))}}catch(e){}return A.aQ(this.a,!1).bd(this.b.d)},
+$0(){A._hlId=this.b.e;A._hlQ=this.b.f;try{if(this.b.e!=null){var _s=(localStorage.getItem("_hlSeen2")||"").split(",");if(_s.indexOf(String(this.b.e))<0)_s.push(String(this.b.e));localStorage.setItem("_hlSeen2",_s.join(","))}}catch(e){}return A.aQ(this.a,!1).bd(this.b.d)},
 $S:0}
 A.Gm.prototype={
 ia(a,b){var s,r,q=b.d6($.rK(),t.wp),p=A.mc(b.d6($.ec(),t.R),new A.aKk(),t.ih,t.y)
