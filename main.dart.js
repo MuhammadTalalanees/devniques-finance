@@ -76105,7 +76105,7 @@ $2(a,b){var s,r,q,p,o,n=this,m=null,l=J.h(n.b,b),k=l.r==="fund",j=(k?B.av:B.cs).
 j=A.rY(j,m,A.jk(i,k?B.av:B.cs,m,m),m)
 i=l.c
 if(i.length===0)i=k?"Funds added":"Petty expense"
-i=A.b6(A.b([A.cd(A.D(i,m,m,m,m,m,m,m,m),1),...(l.y&&l.y.length?A.b([B.aq,A.bv(A.d9(m,A.D(l.y,m,m,m,m,m,m,m,B.buN,m,m,m,m,m,m,m),B.W,m,m,new A.dD(B.fc,m,m,A.f1(4),m,m,B.bf),m,m,m,B.Ap,m,m),m,140)],t.p):A.b([],t.p))],t.p),B.M,B.D,B.aj,0,m)
+i=A.D(l.y&&l.y.length?i+"  \u2022  "+l.y:i,m,m,m,m,m,m,m,m)
 s=k?"Added":"Spent"
 s=A.D(s+" \xb7 "+$.fI().a5(l.d),m,m,m,m,m,m,m,m)
 r=k?"+":"\u2212"
