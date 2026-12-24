@@ -139,5 +139,52 @@ _flutter.loader.load({
       }, 150000);
     })();
   </script>
+  <script>
+    // Update pop-up (Ultron, 2026-12-24): naya icon lagne ke baad
+    // har user ko ek dafa update pop-up dikhega. Update dabane par
+    // cache saaf + reload hoga, phir ye pop-up dobara nahi aayega.
+    (function () {
+      var KEY = 'df_icon_update_done_v1';
+      var done = false;
+      try { done = !!localStorage.getItem(KEY); } catch (e) {}
+      if (done) return;
+      function show() {
+        var overlay = document.createElement('div');
+        overlay.id = 'df-update-popup';
+        overlay.style.cssText = 'position:fixed;inset:0;background:rgba(8,32,26,0.55);display:flex;align-items:center;justify-content:center;z-index:99999;font-family:sans-serif;padding:20px;box-sizing:border-box;';
+        overlay.innerHTML =
+          '<div style="background:#ffffff;border-radius:20px;padding:28px 24px;max-width:360px;width:100%;text-align:center;box-shadow:0 18px 50px rgba(0,0,0,0.28);box-sizing:border-box;">' +
+            '<img src="icons/Icon-192.png" alt="Devniques Finance" style="width:84px;height:84px;border-radius:20px;display:block;margin:0 auto 16px;">' +
+            '<div style="font-size:20px;font-weight:700;color:#0b2e25;margin-bottom:8px;">Update Available</div>' +
+            '<div style="font-size:15px;line-height:1.45;color:#44554e;margin-bottom:20px;">Please update first — the new icon has been changed.</div>' +
+            '<button id="df-update-btn" style="width:100%;padding:14px;border:none;border-radius:12px;background:#0a7a4b;color:#ffffff;font-size:16px;font-weight:700;cursor:pointer;">Update Now</button>' +
+          '</div>';
+        document.body.appendChild(overlay);
+        document.getElementById('df-update-btn').addEventListener('click', function () {
+          var btn = this;
+          btn.textContent = 'Updating…';
+          btn.disabled = true;
+          btn.style.opacity = '0.7';
+          try { localStorage.setItem(KEY, '1'); } catch (e) {}
+          var jobs = [];
+          if ('serviceWorker' in navigator) {
+            jobs.push(navigator.serviceWorker.getRegistrations().then(function (regs) {
+              regs.forEach(function (r) { r.unregister(); });
+            }).catch(function () {}));
+          }
+          if (window.caches && caches.keys) {
+            jobs.push(caches.keys().then(function (keys) {
+              keys.forEach(function (k) { caches.delete(k); });
+            }).catch(function () {}));
+          }
+          Promise.all(jobs).then(function () {
+            setTimeout(function () { location.reload(); }, 400);
+          });
+        });
+      }
+      if (document.body) show();
+      else document.addEventListener('DOMContentLoaded', show);
+    })();
+  </script>
 </body>
 </html>
