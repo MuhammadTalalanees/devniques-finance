@@ -1,11 +1,11 @@
 {
-    "name": "devniques_finance",
-    "short_name": "devniques_finance",
+    "name": "Devniques Finance",
+    "short_name": "Devniques Finance",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#eef9f6",
+    "theme_color": "#0a7a4b",
+    "description": "Devniques Finance \u2014 HR & Payroll",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
